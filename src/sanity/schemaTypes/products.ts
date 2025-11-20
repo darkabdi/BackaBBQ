@@ -1,6 +1,11 @@
 import { defineType, defineField } from 'sanity'
 
-export default defineType({
+
+// ---------------------
+// Product Schema
+// ---------------------
+
+export const product = defineType({
   name: 'product',
   title: 'Product',
   type: 'document',
@@ -23,6 +28,37 @@ export default defineType({
       title: 'Product Image',
       type: 'image',
       options: { hotspot: true },
+    }),
+      defineField({
+      name: 'category',
+      title: 'Category',
+      type: 'string',
+      options: {
+        list: [
+          { title: 'For the Pro', value: 'pro' },
+          { title: 'For the Enthusiast', value: 'enthusiast' },
+        ],
+        layout: 'radio',
+      },
+      validation: Rule => Rule.required(),
+    }),
+  ],
+})
+
+
+// ---------------------
+// Shop Settings Schema
+// ---------------------
+
+export const shopSettings = defineType({
+   name: "shopSettings",
+  title: "Shop Settings",
+  type: "document",
+  fields: [
+    defineField({
+      name: "title",
+      title: "Shop Title",
+      type: "string",
     }),
   ],
 })

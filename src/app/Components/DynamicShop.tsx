@@ -21,6 +21,7 @@ export default async function DynamicShop() {
       "img": image.asset->url
     }`
   );
+  const shop = await client.fetch(`*[_type == "shopSettings"][0]`);
 
   return (
     <section
@@ -28,7 +29,7 @@ export default async function DynamicShop() {
       className="px-6 py-20 bg-gradient-to-b from-slate-900 via-red-900 to-amber-600 text-white"
     >
       <h3 className="text-4xl md:text-5xl font-bold text-center mb-14 font-serif tracking-wide">
-        Our Signature Spices
+        {shop?.title || "Our Signature Spices"}
       </h3>
 
       {products.length === 0 ? (

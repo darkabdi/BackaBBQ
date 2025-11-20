@@ -5,7 +5,8 @@ import Contact from '../app/Components/Contact'
 
 import DynamicShop from './Components/DynamicShop'
 import Parallax from './Components/Parallax'
-import products from '@/sanity/schemaTypes/products'
+import { product } from '@/sanity/schemaTypes/products'
+import ReusableShop from './Components/ReusableShop'
 
 
 export default function HomePage() {
@@ -29,8 +30,9 @@ export default function HomePage() {
       />
       </div>
 
-      <Shop />
-      <DynamicShop/>
+<ReusableShop type="product" title="För Proffsen" category="pro" />
+<ReusableShop type="product" title="För Entusiasten" category="enthusiast" />
+
       <About />
       <Contact />
     </main>

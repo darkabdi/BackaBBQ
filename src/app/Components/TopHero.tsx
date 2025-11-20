@@ -5,7 +5,8 @@ import Image from "next/image";
 
 export default function TopHero() {
   return (
-<div className="text-white p-3 bg-gradient-to-r from-[#0d0d0d] via-[#1a1a1a] to-[#0d0d0d] shadow-lg backdrop-blur-sm border-b border-[#2a2a2a]">
+<div className="text-white p-3 shadow-lg backdrop-blur-sm border-b border-[#2a2a2a] bg-cover bg-center"
+style={{backgroundImage:"url('/blackBG.jpg')"}}  >
       <div className="max-w-7xl mx-auto px-3 flex items-center justify-between">
         {/* Left: contact */}
         <div className="flex items-center gap-6 text-sm">
