@@ -12,7 +12,7 @@ interface ShopProps {
 export default async function ReusableShop({category, type, title }: ShopProps) {
   // Server-side fetch
   const items: ProductType[] = await client.fetch(
-    `*[_type == "${type}" && category == ${category}]{
+    `*[_type == "${type}" && category == "${category}"]{
       _id,
       name,
       description,

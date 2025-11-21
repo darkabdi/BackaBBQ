@@ -30,7 +30,7 @@ export default function HomePage() {
       />
       </div>
 
-<ReusableShop type="product" title="För Proffsen" category="pro" />
+<ReusableShop type="product" title="För Proffsen" category="pro"  />
 <ReusableShop type="product" title="För Entusiasten" category="enthusiast" />
 
       <About />

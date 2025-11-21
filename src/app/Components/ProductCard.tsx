@@ -52,12 +52,12 @@ export default function ProductCard({ item }: { item: ProductType }) {
       {/* MODAL */}
       {showFull && (
         <div
-          className="fixed inset-0 bg-black/70 backdrop-blur-sm flex items-center 
+          className="  fixed inset-0 bg-black/70 backdrop-blur-sm flex items-center 
                      justify-center p-4 z-50 animate-fadeIn"
           onClick={() => setShowFull(false)}
         >
           <div
-            className="relative bg-gradient-to-b from-slate-900 via-red-900 to-amber-600 
+            className=" relative bg-gradient-to-b from-slate-900 via-red-900 to-amber-600 
                        border border-orange-500/30 shadow-xl rounded-2xl p-6 max-w-lg w-full 
                        text-white animate-scaleIn"
             onClick={(e) => e.stopPropagation()}
@@ -94,19 +94,19 @@ export default function ProductCard({ item }: { item: ProductType }) {
             </h4>
 
             {/* FULL DESCRIPTION */}
-            <p className="text-gray-200 leading-relaxed text-lg">
+            <p className="text-gray-200 font-sans leading-relaxed text-lg">
               {item.description}
             </p>
             {/* CONTACT BUTTON */}
-    <div className="flex justify-center mt-6">
-    <a
-    href={`mailto:info@backabbq.com?subject=Product Inquiry: ${encodeURIComponent(
-      item.name)}`}
-    className="text-white bg-orange-500 hover:bg-orange-600 font-semibold 
-               rounded-lg px-6 py-2 transition-all duration-300 shadow-md">
-    Contact for Order
-    </a>
-    </div>
+            <div className="flex justify-center mt-6">
+            <a
+            href={`mailto:info@backabbq.com?subject=Product Inquiry: ${encodeURIComponent(
+            item.name)}`}
+            className="text-white bg-orange-500 hover:bg-orange-600 font-semibold 
+                    rounded-lg px-6 py-2 transition-all duration-300 shadow-md">
+            Contact for Order
+            </a>
+            </div>
           </div>
           
         </div>
