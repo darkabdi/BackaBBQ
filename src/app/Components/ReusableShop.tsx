@@ -25,9 +25,10 @@ export default async function ReusableShop({category, type, title }: ShopProps) 
       id={type}
       className="px-6 py-20 bg-gradient-to-b from-slate-900 via-red-900 to-amber-600 text-white"
     >
-      <h3 className="text-4xl md:text-5xl font-bold text-center mb-14 font-serif tracking-wide">
+      <h3 className="text-4xl md:text-5xl font-bold text-center mb-5 font-serif tracking-wide">
         {title}
       </h3>
+      <div className="w-20 h-1 bg-gray-400 mx-auto mb-8"></div>
 
       {items.length === 0 ? (
         <p className="text-center text-gray-300">Nothing found in Sanity.</p>

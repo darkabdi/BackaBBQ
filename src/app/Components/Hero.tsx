@@ -40,18 +40,7 @@ export default async function Hero() {
     <p className="text-gray-300 leading-relaxed max-w-md mb-10">
       {hero?.description || ' We bring everything you need for the ultimate grill experience from premium smoked meats and handmade sauces to the finest BBQ rubs and accessories. Share the passion, invite your friends, and let’s fire up the grill!'}</p>
 
-    {/* Buttons */}
-    <div className="flex gap-6 flex-col sm:flex-row">
-      {/* Wider orange button */}
-      <a
-        href="#details"
-        className="px-10 py-3 border-2 border-orange-500 text-orange-500 font-semibold tracking-wide hover:bg-orange-500 hover:text-white transition text-center"
-      >
-      {hero?.primaryButtonText || 'MORE DETAILS'}
-      </a>
 
-     
-    </div>
   </section>
 
   {/* Right Image */}

@@ -26,10 +26,10 @@ export const hero = defineType({
             title: 'Description',
             type: 'text',
     }),
-        defineField({
-            name: 'primaryButtonText',
-            title: 'Primary Button Text',
-            type: 'string',
-    }),
+    //     defineField({
+    //         name: 'primaryButtonText',
+    //         title: 'Primary Button Text',
+    //         type: 'string',
+    // }),
     ]
 })

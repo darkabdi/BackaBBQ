@@ -104,7 +104,7 @@ export default function ProductCard({ item }: { item: ProductType }) {
             item.name)}`}
             className="text-white bg-orange-500 hover:bg-orange-600 font-semibold 
                     rounded-lg px-6 py-2 transition-all duration-300 shadow-md">
-            Contact for Order
+            Beställ
             </a>
             </div>
           </div>

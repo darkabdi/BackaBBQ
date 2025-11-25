@@ -24,8 +24,8 @@ export default function HomePage() {
       <div className='mt-0'>
       <Parallax
       image='/AllSpices.JPG'
-       title="Authentic Spices"
-        subtitle="Experience the finest flavors, sourced with passion and care."
+       title="Autentiska Kryddor"
+        subtitle="Upplev de finaste smakerna, framtagna med passion och omsorg."
         height="60vh"
       />
       </div>
