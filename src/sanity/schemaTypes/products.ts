@@ -50,15 +50,15 @@ export const product = defineType({
 // Shop Settings Schema
 // ---------------------
 
-export const shopSettings = defineType({
-   name: "shopSettings",
-  title: "Shop Settings",
-  type: "document",
-  fields: [
-    defineField({
-      name: "title",
-      title: "Shop Title",
-      type: "string",
-    }),
-  ],
-})
+// export const shopSettings = defineType({
+//    name: "shopSettings",
+//   title: "Shop Settings",
+//   type: "document",
+//   fields: [
+//     defineField({
+//       name: "title",
+//       title: "Shop Title",
+//       type: "string",
+//     }),
+//   ],
+// })

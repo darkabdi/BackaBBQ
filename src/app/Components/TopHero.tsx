@@ -2,6 +2,8 @@ import { FaFacebookF, FaInstagram, FaPhoneAlt, FaYoutube } from "react-icons/fa"
 import { BsTwitterX } from "react-icons/bs";
 import { CiMail } from "react-icons/ci";
 import Image from "next/image";
+import DealerButton from "./DealerButton"
+
 
 export default function TopHero() {
   return (
@@ -38,18 +40,26 @@ style={{backgroundImage:"url('/blackBG.jpg')"}}  >
 
         {/* Right: socials */}
         <div className="flex items-center justify-between gap-3">
-    <a
-  href="https://www.facebook.com/share/1A5K8VE3rk/?mibextid=wwXIfr"
-  target="_blank"
-  rel="noopener noreferrer"
-  className="flex items-center justify-center hover:opacity-80 transition"
->
-  <img
-    src="/facebook.png" // adjust filename if different
-    alt="Facebook"
-    className="w-20 h-20 object-contain"
-  />
-</a>
+
+            <nav className="flex items-center gap-4">
+              {/* other links */}
+
+              <DealerButton />
+            </nav>
+
+       <a
+        href="https://www.facebook.com/share/1A5K8VE3rk/?mibextid=wwXIfr"
+        target="_blank"
+        rel="noopener noreferrer"
+        className="flex items-center justify-center hover:opacity-80 transition">
+
+        <img
+          src="/facebook.png" // adjust filename if different
+          alt="Facebook"
+          className="w-20 h-20 object-contain"
+        />
+        </a>
+
         </div>
       </div>
     </div>
